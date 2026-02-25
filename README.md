@@ -1,2 +1,2 @@
 # Primeiro-teste-QA
-Validando login do site The Internet
+"Esse projeto automatiza testes de login usando Selenium e Python. Ele abre uma página de teste, preenche o formulário e valida o login. Para executar, basta ter o Python e o Selenium instalados e rodar o script."
